@@ -5,6 +5,9 @@
 My background is in the infrastructure these systems run on — contact center platforms, SIP trunks, and enterprise networks — so the tools I build are designed around how that infrastructure works.
 
 ## 🔧 What I'm building
+
+**[claude-mcp-cc-provisioning](https://github.com/Rajmohan80/claude-mcp-cc-provisioning)** — AI-driven Cisco Webex Contact Center provisioning via Claude Desktop and ACP. Customer requirements → Excel design workbook → 9 MCP tool calls → live IVR. No Control Hub clicks required.
+
 **[mcp-for-cisco](https://github.com/Rajmohan80/mcp-for-cisco)** — A technical guide to the Model Context Protocol for Cisco network and contact center engineers. 23 chapters covering Catalyst Center, SD-WAN, Webex and Contact Center, with working code examples and a field troubleshooting guide mapping Cisco CLI commands to their MCP equivalents. Written with AI assistance.
 
 **[wxcc-slm](https://github.com/Rajmohan80/wxcc-slm)** — Domain-specific AI assistant for Cisco Webex Contact Center solution design.
