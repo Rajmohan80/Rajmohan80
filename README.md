@@ -5,6 +5,9 @@
 My background is in the infrastructure these systems run on — contact center platforms, SIP trunks, and enterprise networks — so the tools I build are designed around how that infrastructure works.
 
 ## 🔧 What I'm building
+**[agentic-aiops](https://github.com/Rajmohan80/agentic-aiops)** — AI agent for network operations on Google Cloud.
+An engineer asks about a lab network in plain English; an AI model picks router commands (BGP, OSPF, routes, interfaces, ping) through an MCP server, runs them on three FRRouting routers, and answers from the live output. Router changes stop and wait for an explicit YES CONFIRM. Includes the architecture, lab setup steps, test sessions, and results, including what failed.
+
 
 **[claude-mcp-cc-provisioning](https://github.com/Rajmohan80/claude-mcp-cc-provisioning)** — AI-driven Cisco Webex Contact Center provisioning via Claude Desktop and ACP. Customer requirements → Excel design workbook → 9 MCP tool calls → live IVR. No Control Hub clicks required.
 
